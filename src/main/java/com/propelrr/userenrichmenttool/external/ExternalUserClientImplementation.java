@@ -1,6 +1,7 @@
 package com.propelrr.userenrichmenttool.external;
 
 import com.propelrr.userenrichmenttool.core.application.ExternalUserClient;
+import com.propelrr.userenrichmenttool.core.application.enricheduser.EnrichedUserReadModel;
 import com.propelrr.userenrichmenttool.core.domain.EnrichedUser;
 import org.springframework.core.ParameterizedTypeReference;
 import org.springframework.stereotype.Component;
@@ -21,11 +22,11 @@ public class ExternalUserClientImplementation implements ExternalUserClient {
     }
 
     @Override
-    public List<EnrichedUser> fetchUsers() {
-        List<EnrichedUser> users = webClient.get()
+    public List<EnrichedUserReadModel> fetchUsers() {
+        List<EnrichedUserReadModel> users = webClient.get()
                 .uri("/users")
                 .retrieve()
-                .bodyToMono(new ParameterizedTypeReference<List<EnrichedUser>>() {})
+                .bodyToMono(new ParameterizedTypeReference<List<EnrichedUserReadModel>>() {})
                 .block();
 
         return Optional.ofNullable(users).orElse(Collections.emptyList());

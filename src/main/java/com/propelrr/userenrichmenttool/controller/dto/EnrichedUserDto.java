@@ -30,14 +30,6 @@ public class EnrichedUserDto {
         this.lastUpdated = lastUpdated;
     }
 
-    public EnrichedUserDto(EnrichedUser user) {
-        this.id = user.getId();
-        this.name = user.getName();
-        this.email = user.getEmail();
-        this.department = user.getDepartment();
-        this.lastUpdated = user.getLastUpdated();
-    }
-
     public Long getId() {
         return id;
     }

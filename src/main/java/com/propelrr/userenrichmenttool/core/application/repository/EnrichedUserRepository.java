@@ -2,7 +2,10 @@ package com.propelrr.userenrichmenttool.core.application.repository;
 
 import com.propelrr.userenrichmenttool.core.application.enricheduser.EnrichedUserReadModel;
 import com.propelrr.userenrichmenttool.core.domain.EnrichedUser;
+import java.util.List;
 
 public interface EnrichedUserRepository {
-    public EnrichedUserReadModel create(EnrichedUser enrichedUser);
+    EnrichedUserReadModel create(EnrichedUser enrichedUser);
+
+    List<EnrichedUserReadModel> getAll();
 }

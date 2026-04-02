@@ -9,6 +9,8 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Repository;
 
+import java.util.List;
+
 @Repository
 public class EnrichedUserPersistenceAdapter implements EnrichedUserRepository {
     private final EnrichedUserJpaRepository enrichedUserJpaRepository;
@@ -30,5 +32,14 @@ public class EnrichedUserPersistenceAdapter implements EnrichedUserRepository {
         logger.info("Enriched user successfully created. ID: {}", savedUser.getId());
 
         return enrichedUserDboMapper.toReadModel(savedUser);
+    }
+
+    @Override
+    public List<EnrichedUserReadModel> getAll() {
+        List<EnrichedUserDbo> dbos = enrichedUserJpaRepository.findAll();
+
+        return dbos.stream()
+                .map(enrichedUserDboMapper::toReadModel)
+                .toList();
     }
 }

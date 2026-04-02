@@ -1,6 +1,7 @@
 package com.propelrr.userenrichmenttool.core.application.enricheduser.usecase;
 
 
+import com.propelrr.userenrichmenttool.core.application.enricheduser.EnrichedUserReadModel;
 import com.propelrr.userenrichmenttool.core.domain.EnrichedUser;
 import com.propelrr.userenrichmenttool.core.application.ExternalUserClient;
 
@@ -14,7 +15,7 @@ public class FetchExternalUseCase {
         this.externalUserClient = externalUserClient;
     }
 
-    public List<EnrichedUser> execute() {
+    public List<EnrichedUserReadModel> execute() {
         return externalUserClient.fetchUsers();
     }
 }
