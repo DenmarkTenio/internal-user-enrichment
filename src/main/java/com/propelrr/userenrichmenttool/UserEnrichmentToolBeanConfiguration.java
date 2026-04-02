@@ -1,7 +1,9 @@
 package com.propelrr.userenrichmenttool;
 
+import com.propelrr.userenrichmenttool.core.application.enricheduser.usecase.CreateEnrichedUserUseCase;
 import com.propelrr.userenrichmenttool.core.application.enricheduser.usecase.FetchExternalUseCase;
 import com.propelrr.userenrichmenttool.core.application.ExternalUserClient;
+import com.propelrr.userenrichmenttool.core.application.repository.EnrichedUserRepository;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
@@ -11,5 +13,10 @@ public class UserEnrichmentToolBeanConfiguration {
     @Bean
     FetchExternalUseCase fetchExternalUseCase(ExternalUserClient externalUserClient) {
         return new FetchExternalUseCase(externalUserClient);
+    }
+
+    @Bean
+    CreateEnrichedUserUseCase createEnrichedUserUseCase(EnrichedUserRepository enrichedUserRepository) {
+        return new CreateEnrichedUserUseCase(enrichedUserRepository);
     }
 }

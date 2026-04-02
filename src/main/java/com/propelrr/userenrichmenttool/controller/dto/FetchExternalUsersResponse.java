@@ -1,7 +1,4 @@
-package com.propelrr.userenrichmenttool.controller;
-
-import com.propelrr.userenrichmenttool.controller.dto.EnrichedUserDto;
-import com.propelrr.userenrichmenttool.core.domain.EnrichedUser;
+package com.propelrr.userenrichmenttool.controller.dto;
 
 import java.util.List;
 

@@ -40,23 +40,6 @@ public class EnrichedUser {
         this.lastUpdated = OffsetDateTime.now();
     }
 
-    public EnrichedUser(
-            Long id,
-            String name,
-            String email,
-            Department department
-    ) {
-        if (id == null) {
-            throw new IllegalArgumentException("ID cannot be null");
-        }
-
-        this.id = id;
-        this.name = name;
-        this.email = email;
-        this.department = department;
-        this.lastUpdated = OffsetDateTime.now();
-    }
-
     public Long getId() {
         return id;
     }
@@ -75,14 +58,6 @@ public class EnrichedUser {
 
     public OffsetDateTime getLastUpdated() {
         return lastUpdated;
-    }
-
-    public void setName(String name) {
-        this.name = name;
-    }
-
-    public void setEmail(String email) {
-        this.email = email;
     }
 
     public void setDepartment(Department department) {
