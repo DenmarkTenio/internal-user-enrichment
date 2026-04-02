@@ -5,7 +5,6 @@ import com.propelrr.userenrichmenttool.controller.dto.CreateEnrichedUserResponse
 import com.propelrr.userenrichmenttool.core.application.enricheduser.EnrichedUserReadModel;
 import com.propelrr.userenrichmenttool.core.application.enricheduser.usecase.CreateEnrichedUserUseCase;
 import com.propelrr.userenrichmenttool.core.domain.command.CreateEnrichedUserCommand;
-import com.propelrr.userenrichmenttool.persistence.dbo.EnrichedUserDbo;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;

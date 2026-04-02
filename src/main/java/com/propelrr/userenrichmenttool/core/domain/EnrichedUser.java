@@ -68,7 +68,7 @@ public class EnrichedUser {
         this.lastUpdated = lastUpdated;
     }
 
-    public EnrichedUser create(
+    public static EnrichedUser create(
             String name,
             String email,
             Department department

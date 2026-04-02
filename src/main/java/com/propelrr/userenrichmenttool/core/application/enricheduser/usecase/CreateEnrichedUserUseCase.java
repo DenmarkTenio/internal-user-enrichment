@@ -13,7 +13,7 @@ public class CreateEnrichedUserUseCase {
     }
 
     public EnrichedUserReadModel execute(CreateEnrichedUserCommand createEnrichedUserCommand) {
-        EnrichedUser newEnrichedUser = new EnrichedUser(
+        EnrichedUser newEnrichedUser = EnrichedUser.create(
                 createEnrichedUserCommand.name(),
                 createEnrichedUserCommand.email(),
                 createEnrichedUserCommand.department()

@@ -2,7 +2,6 @@ package com.propelrr.userenrichmenttool.controller;
 
 import com.propelrr.userenrichmenttool.controller.dto.EnrichedUserDto;
 import com.propelrr.userenrichmenttool.core.application.enricheduser.EnrichedUserReadModel;
-import com.propelrr.userenrichmenttool.core.domain.EnrichedUser;
 import org.springframework.stereotype.Component;
 
 @Component

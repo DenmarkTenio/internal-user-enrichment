@@ -1,7 +1,6 @@
 package com.propelrr.userenrichmenttool.controller.dto;
 
 import com.propelrr.userenrichmenttool.core.application.Department;
-import com.propelrr.userenrichmenttool.core.domain.EnrichedUser;
 
 import java.time.OffsetDateTime;
 

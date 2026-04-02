@@ -1,9 +1,8 @@
 package com.propelrr.userenrichmenttool.core.application.enricheduser.usecase;
 
 
-import com.propelrr.userenrichmenttool.core.application.enricheduser.EnrichedUserReadModel;
-import com.propelrr.userenrichmenttool.core.domain.EnrichedUser;
 import com.propelrr.userenrichmenttool.core.application.ExternalUserClient;
+import com.propelrr.userenrichmenttool.core.application.enricheduser.EnrichedUserReadModel;
 
 import java.util.List;
 

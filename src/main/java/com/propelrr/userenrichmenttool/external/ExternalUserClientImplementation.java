@@ -2,10 +2,8 @@ package com.propelrr.userenrichmenttool.external;
 
 import com.propelrr.userenrichmenttool.core.application.ExternalUserClient;
 import com.propelrr.userenrichmenttool.core.application.enricheduser.EnrichedUserReadModel;
-import com.propelrr.userenrichmenttool.core.domain.EnrichedUser;
 import org.springframework.core.ParameterizedTypeReference;
 import org.springframework.stereotype.Component;
-import org.springframework.web.client.RestTemplate;
 import org.springframework.web.reactive.function.client.WebClient;
 
 import java.util.Collections;
